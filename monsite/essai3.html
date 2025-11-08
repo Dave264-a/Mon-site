@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Exemples de listes — BOSSOU David</title>
+  <link rel="stylesheet" href="global.css" />
+</head>
+<body>
+  <div class="container">
+
+    <header class="site-header">
+      <div class="brand" aria-hidden="true">BD</div>
+      <div>
+        <h1 class="page-title">Exemples de listes</h1>
+        <p class="page-sub">Référence — styles homogènes pour tout le site</p>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="ul-title">
+      <h2 id="ul-title">Liste non ordonnée simple</h2>
+      <ul>
+        <li>Fraises</li>
+        <li>Framboises</li>
+        <li>Cerises</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="ol-title">
+      <h2 id="ol-title">Liste ordonnée</h2>
+      <ol>
+        <li>Je me lève</li>
+        <li>Je mange et je bois</li>
+        <li>Je retourne me coucher</li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="dl-title">
+      <h2 id="dl-title">Liste de descriptions (dl)</h2>
+      <dl>
+        <dt>Chat</dt>
+        <dd>Animal à 4 pattes qui fait "Miaou !"</dd>
+
+        <dt>Chien</dt>
+        <dd>Animal à 4 pattes qui fait "Ouaf Ouaf !"</dd>
+
+        <dt>Prof de maths</dt>
+        <dd>Personne qui enseigne des choses que personne ne comprend (avec humour).</dd>
+      </dl>
+    </section>
+
+    <section class="card" aria-labelledby="retrait-title">
+      <h2 id="retrait-title">Listes avec et sans retrait</h2>
+      <p>Voici une liste avec retrait (par défaut) :</p>
+      <ul class="retrait">
+        <li>Liste<br/>à puces</li>
+        <li>Ligne 1<br/>Ligne 2</li>
+        <li>Vous pouvez voir<br/>que le texte est décalé sur la droite</li>
+      </ul>
+
+      <p>Voici une liste sans retrait :</p>
+      <ul class="pas_de_retrait">
+        <li>Liste<br/>à puces</li>
+        <li>Ligne 1<br/>Ligne 2</li>
+        <li>Vous pouvez voir<br/>que le texte n'est pas décalé</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="styles-title">
+      <h2 id="styles-title">Variantes visuelles</h2>
+
+      <p>Avec <em>disc</em> (défaut) :</p>
+      <ul>
+        <li>Liste</li><li>à</li><li>puces</li>
+      </ul>
+
+      <p>Avec <em>circle</em> :</p>
+      <ul class="cercle">
+        <li>Liste</li><li>à</li><li>puces</li>
+      </ul>
+
+      <p>Avec <em>square</em> :</p>
+      <ul class="carre">
+        <li>Liste</li><li>à</li><li>puces</li>
+      </ul>
+
+      <p>Sans puces (<em>none</em>) :</p>
+      <ul class="rien">
+        <li>Liste</li><li>à</li><li>puces</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="ordered-title">
+      <h2 id="ordered-title">Listes ordonnées : variantes</h2>
+
+      <p>Decimal (par défaut) :</p>
+      <ol>
+        <li>Un</li><li>Deux</li><li>Trois</li><li>Quatre</li>
+      </ol>
+
+      <p>Decimal-leading-zero :</p>
+      <ol class="commence_a_zero">
+        <li>Un</li><li>Deux</li><li>Trois</li><li>Quatre</li>
+      </ol>
+
+      <p>Lower-alpha :</p>
+      <ol class="lettres_minuscules">
+        <li>Un</li><li>Deux</li><li>Trois</li><li>Quatre</li>
+      </ol>
+
+      <p>Upper-roman :</p>
+      <ol class="chiffres_romains">
+        <li>Un</li><li>Deux</li><li>Trois</li><li>Quatre</li>
+      </ol>
+
+      <p>Lower-greek :</p>
+      <ol class="lettres_grecques">
+        <li>Un</li><li>Deux</li><li>Trois</li><li>Quatre</li>
+      </ol>
+    </section>
+
+  </div>
+</body>
+</html>

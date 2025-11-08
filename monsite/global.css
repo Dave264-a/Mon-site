@@ -1,0 +1,127 @@
+/* global.css — style commun pour tout le site (ivoire / charbon / or) */
+
+/* Import des polices */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
+:root{
+  --charbon: #111316;
+  --ivoire:  #F7F5F2;
+  --or:      #CFAF59;
+  --gris:    #60656A;
+  --card-bg: #ffffff;
+  --radius: 12px;
+  --container-max: 1100px;
+  --gutter: 18px;
+  --primary-blue: #0078d7; /* bleu utilisé dans Tableau.html */
+
+}
+
+/* Reset léger */
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; padding:0; background:var(--ivoire); color:var(--charbon); font-family:"Inter",system-ui, -apple-system, "Segoe UI", Roboto, Arial; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;}
+a{color:var(--or); text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Conteneur central */
+.container{
+  max-width:var(--container-max);
+  margin:28px auto;
+  padding:22px;
+  display:block;
+  gap:var(--gutter);
+}
+
+/* En-tête commun */
+.site-header{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:14px;
+  background: linear-gradient(180deg,#fff,#fbf8f1);
+  border-radius:calc(var(--radius) + 4px);
+  box-shadow: 0 10px 30px rgba(17,19,22,0.04);
+  border:1px solid rgba(17,19,22,0.03);
+  margin-bottom:22px;
+}
+.brand{
+  width:68px; height:48px; border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-family:"Playfair Display", serif; font-weight:700; color:var(--charbon);
+  background:linear-gradient(135deg,#fff,#f3efe8);
+  border:1px solid rgba(17,19,22,0.04);
+}
+
+/* Titre de page */
+.page-title{font-family:"Playfair Display",serif; font-size:20px; margin:0 0 6px 0; color:var(--charbon);}
+.page-sub{color:var(--gris); margin:0; font-size:13px;}
+
+/* Card (pour sections) */
+.card{
+  background:var(--card-bg);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow: 0 12px 30px rgba(17,19,22,0.04);
+  border:1px solid rgba(17,19,22,0.03);
+  margin-bottom:18px;
+}
+
+/* Titres de sections */
+.card h2{font-family:"Playfair Display", serif; margin:0 0 10px 0; color:var(--charbon); font-size:18px;}
+.card p{color:var(--gris); line-height:1.6; margin:0 0 12px 0; font-size:15px;}
+
+/* Styles pour listes — visuels cohérents */
+ul, ol, dl{
+  margin: 10px 0 16px 22px;
+  color:var(--gris);
+  line-height:1.6;
+  font-size:15px;
+}
+
+/* classes d'exemple pour types de puces */
+ul.cercle{ list-style-type: circle; }
+ul.carre{ list-style-type: square; }
+ul.rien{ list-style-type: none; padding-left: 0; }
+ul.retrait{ margin-left: 40px; }      /* version avec retrait */
+ul.pas_de_retrait{ margin-left: 0; padding-left: 0; list-style: none; }
+
+/* listes ordonnées spéciales */
+ol.commence_a_zero{ list-style-type: decimal-leading-zero; }
+ol.lettres_minuscules{ list-style-type: lower-alpha; }
+ol.chiffres_romains{ list-style-type: upper-roman; }
+ol.lettres_grecques{ list-style-type: lower-greek; }
+
+/* Description list styling */
+dl{ margin-left: 0; }
+dt{ font-weight:700; color:var(--charbon); margin-top:10px; }
+dd{ margin-left:20px; color:var(--gris); margin-bottom:8px; }
+
+/* petits accents visuels */
+.label{
+  display:inline-block; padding:6px 10px; border-radius:999px;
+  background: linear-gradient(90deg,#fff,#fbf8f1); border:1px solid rgba(17,19,22,0.04); font-weight:600; color:var(--charbon); font-size:13px;
+}
+
+/* responsive */
+@media (max-width:820px){
+  .container{padding:14px;}
+  .site-header{flex-direction:column; text-align:center; gap:8px;}
+}
+ :root{
+      --primary: #0099ff;   /* bleu vif */
+      --secondary: #00bfa6; /* teal / vert-bleu */
+      --dark: #005fa3;      /* bleu foncé accent */
+      --card: rgba(255,255,255,0.96);
+      --muted: #264653;
+      --shadow: rgba(0,82,153,0.12);
+      --radius: 14px;
+    }
+/* Titres et textes principaux en bleu */
+h1, h2, h3 {
+    color: var(--primary-blue);
+}
+
+/* Pour les th des tableaux */
+th {
+   background-color: #e6f3ff; /* bleu clair du tableau */
+    color: var(--primary-blue);
+}

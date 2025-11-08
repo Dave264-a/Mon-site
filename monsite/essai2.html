@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site en action — BOSSOU David</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --charbon: #111316;
+      --ivoire:  #f9f9f7;
+      --or:      #cfae59;
+      --gris:    #666;
+      --max:     1000px;
+      --radius:  12px;
+    }
+
+    body {
+      background: var(--ivoire);
+      font-family: "Inter", sans-serif;
+      color: var(--charbon);
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* ===== En-tête ===== */
+    header.entete {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      padding: 10px 20px;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      margin-bottom: 30px;
+    }
+
+    .logo-ministere, .logo-pigier {
+      width: 90px;
+      height: auto;
+      border-radius: 6px;
+      transition: transform 0.3s;
+    }
+
+    .logo-ministere:hover,
+    .logo-pigier:hover {
+      transform: scale(1.05);
+    }
+
+    .titre-container {
+      text-align: center;
+    }
+
+    .titre {
+      font-family: "Playfair Display", serif;
+      font-size: 26px;
+      margin: 0;
+      color: var(--charbon);
+    }
+
+    .nom a {
+      font-size: 18px;
+      text-decoration: none;
+      color: var(--or);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .nom a:hover {
+      color: var(--charbon);
+    }
+
+    /* ===== Sections ===== */
+    section {
+      background: white;
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+      margin-bottom: 25px;
+    }
+
+    h3, h2 {
+      font-family: "Playfair Display", serif;
+      color: var(--charbon);
+    }
+
+    h3::before {
+      content: "★ ";
+      color: var(--or);
+    }
+
+    p, li {
+      color: var(--gris);
+      line-height: 1.6;
+    }
+
+    a.email-link {
+      color: var(--or);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a.email-link:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Photo Sonic ===== */
+    .photo-section {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .photo img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--or);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .photo img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .photo-note {
+      font-size: 15px;
+      color: var(--charbon);
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    /* ===== Listes ===== */
+    ol, ul {
+      margin-left: 30px;
+      color: var(--gris);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 780px) {
+      header.entete {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+      .logo-ministere, .logo-pigier {
+        width: 70px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header class="entete">
+      <a href="https://enseignementsuperieur.gouv.bj/">
+        <img src="ministere.png" alt="Ministère" class="logo-ministere">
+      </a>
+
+      <div class="titre-container">
+        <h1 class="titre">Bienvenue sur mon site web</h1>
+        <h2 class="nom"><a href="#ancre">BOSSOU David</a></h2>
+      </div>
+
+      <a href="https://pigier-benin.com/">
+        <img src="pigier-logo.png.jpg" alt="Pigier" class="logo-pigier">
+      </a>
+    </header>
+
+    <section id="info-personnelle">
+      <h3>I - Informations personnelles</h3>
+      <p>
+        <strong>Nom :</strong> BOSSOU<br/>
+        <strong>Prénom :</strong> David<br/>
+        <strong>Sexe :</strong> Masculin<br/>
+        <strong>Contact :</strong> +229 0153303001<br/>
+        <strong>Mail :</strong> <a class="email-link" href="mailto:davidbossou53@gmail.com?subject=Message%20depuis%20votre%20site">davidbossou53@gmail.com</a>
+      </p>
+    </section>
+
+    <section class="photo-section">
+      <div class="photo">
+        <a href="essai1.html" title="Cliquer pour plus de détails">
+          <img src="sonic.jpg" alt="Photo de profil (cliquer pour détails)">
+        </a>
+      </div>
+      <p class="photo-note">Cliquez sur Sonic pour plus de détails ✨</p>
+    </section>
+
+    <section>
+      <h2>II - Mes Formations</h2>
+      <ol>
+        <li>CEP : 2015–2016</li>
+        <li>BEPC : 2019–2020</li>
+        <li>BAC : 2022–2023</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>III - Mes Loisirs</h2>
+      <ul>
+        <li>Football</li>
+        <li>Musique</li>
+        <li>Photographie</li>
+        <li>Danse</li>
+      </ul>
+    </section>
+
+    <section id="ancre">
+      <h2>IV - Ma situation professionnelle</h2>
+      <p>
+        Je suis actuellement étudiant en deuxième année de <strong>Réseau Informatique, Mobilité et Sécurité</strong> à PIGIER Bénin.<br/><br/>
+        Ma formation me permet d’acquérir des compétences solides en <strong>administration des réseaux</strong> et en <strong>cybersécurité</strong>.  
+        J’apprends à configurer, sécuriser et maintenir des infrastructures informatiques complexes.<br/><br/>
+        Je maîtrise les bases du routage, du switching, ainsi que la mise en place de pare-feu et de VPN.<br/>
+        Je m’intéresse particulièrement à la détection et à la prévention des cyberattaques.<br/><br/>
+        Mon objectif est de devenir un expert capable de protéger efficacement les systèmes d’information.<br/>
+        À terme, j’ambitionne de devenir <strong>administrateur réseau</strong> et d’accompagner les entreprises dans la bonne gestion de leurs infrastructures informatiques.
+      </p>
+    </section>
+  </div>
+</body>
+</html>

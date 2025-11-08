@@ -1,0 +1,120 @@
+/* ==== Style général ==== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(120deg, #0099ff, #00bfa6);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.form {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #0078d7;
+  margin-bottom: 25px;
+}
+
+/* ==== Fieldsets ==== */
+fieldset {
+  border: 2px solid #0078d7;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #0078d7;
+  padding: 0 10px;
+}
+
+/* ==== Labels & Inputs ==== */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+textarea {
+  resize: none;
+}
+
+/* ==== Radios ==== */
+.radios label {
+  display: block;
+  margin: 8px 0;
+}
+
+.question {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ==== Boutons ==== */
+.actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #005fa3;
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 2px solid #0078d7;
+  color: #0078d7;
+}
+
+.btn-ghost:hover {
+  background-color: #0078d7;
+  color: white;
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 600px) {
+  .form {
+    padding: 20px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+}

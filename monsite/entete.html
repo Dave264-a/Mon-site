@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>En-tête du site</title>
+    <style>
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #f8f9fa, #e6f0fa);
+            font-family: "Poppins", sans-serif;
+        }
+
+        /* ======= EN-TÊTE ======= */
+        .entete {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 40px;
+            background: linear-gradient(90deg, #ffffff, #f0f6ff, #ffffff);
+            background-size: 200% 200%;
+            animation: gradientMove 10s ease infinite;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border-bottom: 3px solid #0077cc;
+        }
+
+        /* Animation du fond */
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .logo-ministere, .logo-pigier {
+            height: 70px;
+            border-radius: 12px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        /* Effet de zoom léger sur survol */
+        .logo-ministere:hover, .logo-pigier:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px rgba(0, 119, 204, 0.4);
+        }
+
+        /* ======= TITRE CENTRAL ======= */
+        .titre-container {
+            text-align: center;
+            flex-grow: 1;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .defilement {
+            font-size: 30px;
+            font-weight: 700;
+            color: #003366;
+            white-space: nowrap;
+            display: inline-block;
+            animation: slideInOut 8s ease-in-out infinite;
+            position: relative;
+        }
+
+        /* Effet de translation du texte */
+        @keyframes slideInOut {
+            0% { transform: translateX(100%); opacity: 0; }
+            15% { transform: translateX(0%); opacity: 1; }
+            85% { transform: translateX(0%); opacity: 1; }
+            100% { transform: translateX(-100%); opacity: 0; }
+        }
+
+        /* Effet de brillance sur le texte */
+        .defilement::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -75px;
+            width: 50px;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255,255,255,0.7), transparent);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { left: -75px; }
+            100% { left: 100%; }
+        }
+
+        /* ======= RESPONSIVE ======= */
+        @media (max-width: 600px) {
+            .entete {
+                flex-direction: column;
+                padding: 10px;
+                text-align: center;
+            }
+
+            .logo-ministere, .logo-pigier {
+                height: 55px;
+                margin: 5px 0;
+            }
+
+            .defilement {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="entete">
+        <a href="https://enseignementsuperieur.gouv.bj/" target="_blank">
+            <img src="ministere.png" alt="Ministère" class="logo-ministere">
+        </a>
+        
+        <div class="titre-container">
+            <h1 class="defilement">🌟 BIENVENUE SUR MON SITE WEB 🌟</h1>
+        </div>
+        
+        <a href="https://pigier-benin.com/" target="_blank">
+            <img src="pigier-logo.png.jpg" alt="Pigier" class="logo-pigier">
+        </a>
+    </header>
+</body>
+</html>

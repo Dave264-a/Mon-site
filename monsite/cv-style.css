@@ -1,0 +1,167 @@
+/* === STYLE MODERNE DU CV DE DAVID BOSSOU === */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.cv-wrapper {
+  display: flex;
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #fff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* === Colonne gauche === */
+.sidebar {
+  background: linear-gradient(135deg, #2d2f36, #1a1b20);
+  color: #fff;
+  width: 30%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar .photo-box img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid #ffcc70;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.sidebar h2 {
+  font-size: 1.5em;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.sidebar h2 span {
+  color: #ffcc70;
+}
+
+.sidebar h3 {
+  border-bottom: 2px solid #ffcc70;
+  padding-bottom: 5px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 10px;
+  font-size: 0.95em;
+}
+
+/* === Colonne droite === */
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.main-content h1,
+.main-content h2 {
+  color: #2d2f36;
+}
+
+.hero h1 {
+  text-align: center;
+  font-size: 2em;
+  color: #ffcc70;
+  margin-bottom: 30px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.left h4 {
+  margin: 0;
+  color: #444;
+  font-size: 1.1em;
+}
+
+.right {
+  font-weight: bold;
+  color: #777;
+}
+
+hr.dashed {
+  border: none;
+  border-top: 2px dashed #ccc;
+  margin: 20px 0;
+}
+
+/* Expériences */
+.exp-item {
+  margin-bottom: 20px;
+}
+
+.exp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.exp-head h4 {
+  margin: 0;
+  color: #ffcc70;
+}
+
+.exp-date {
+  font-size: 0.9em;
+  color: #666;
+}
+
+/* === Langues === */
+.bar {
+  display: inline-block;
+  height: 6px;
+  background: #ffcc70;
+  border-radius: 10px;
+  margin-left: 10px;
+}
+
+.bar.full {
+  width: 60px;
+}
+
+.bar.mid {
+  width: 35px;
+}
+
+/* Responsive */
+@media screen and (max-width: 800px) {
+  .cv-wrapper {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    text-align: center;
+  }
+  .main-content {
+    padding: 20px;
+  }
+}

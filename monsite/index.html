@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Accueil — BONJOUR TOUT LE MONDE</title>
+
+  <!-- Polices (Inter + Playfair) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ----- THEME (utilise la palette tableau + formulaire) ----- */
+    :root{
+      --primary: #0099ff;   /* bleu vif */
+      --secondary: #00bfa6; /* teal / vert-bleu */
+      --dark: #005fa3;      /* bleu foncé accent */
+      --card: rgba(255,255,255,0.96);
+      --muted: #264653;
+      --shadow: rgba(0,82,153,0.12);
+      --radius: 14px;
+    }
+
+    /* Reset minimal */
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:"Inter",system-ui, -apple-system, "Segoe UI", Roboto, Arial; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;}
+    body{
+      background: linear-gradient(180deg, #e6f6ff 0%, #f0fbfa 60%);
+      color: var(--muted);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+    }
+
+    /* Hero card */
+    .hero{
+      width: min(980px, 96%);
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 40px 36px;
+      box-shadow: 0 18px 46px var(--shadow);
+      text-align: center;
+      overflow: hidden;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    /* animation fade+rise (respect reduced motion) */
+    @keyframes fadeUp { from { opacity:0; transform: translateY(18px) scale(.995);} to { opacity:1; transform:none; } }
+    @media (prefers-reduced-motion: reduce){ .anim{animation:none !important; opacity:1 !important; transform:none !important;} }
+
+    .anim { opacity:0; animation: fadeUp 520ms cubic-bezier(.22,.9,.35,1) forwards; }
+    .anim.delay-1{ animation-delay:120ms; } .anim.delay-2{ animation-delay:340ms; } .anim.delay-3{ animation-delay:560ms; } .anim.delay-4{ animation-delay:780ms; }
+
+    /* Title */
+    .greeting{
+      font-family:"Playfair Display", serif;
+      font-size:34px;
+      margin:0 0 10px 0;
+      color:var(--dark);
+      letter-spacing:.4px;
+    }
+
+    /* decorative divider */
+    .divider{
+      width: 84px;
+      height:6px;
+      background: linear-gradient(90deg,var(--primary),var(--secondary));
+      margin: 14px auto;
+      border-radius: 8px;
+      opacity:.98;
+    }
+
+    /* subtitle (typewriter-like but shorter and safer) */
+    .subtitle{
+      font-size:18px;
+      color: #133a57;
+      display:inline-block;
+      white-space:nowrap;
+      overflow:hidden;
+      border-right: 3px solid rgba(0,82,153,0.9);
+      box-sizing:content-box;
+      width:0;               /* default hidden, then animates to full width */
+      animation: typing 900ms steps(40,end) 420ms forwards, blink-caret 900ms step-end infinite 1400ms;
+    }
+    @keyframes typing{ from { width:0 } to { width: 100% } }
+    @keyframes blink-caret{ 50%{ border-color:transparent } }
+
+    @media (prefers-reduced-motion: reduce){
+      .subtitle{ animation:none; border-right:none; width:auto; }
+    }
+
+    /* lead text */
+    .lead{
+      margin:14px 0 18px;
+      font-size:17px;
+      color:var(--muted);
+      line-height:1.5;
+    }
+
+    /* CTA */
+    .cta{
+      display:inline-block;
+      margin-top:8px;
+      background: linear-gradient(90deg,var(--primary), var(--secondary));
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight:700;
+      text-decoration:none;
+      box-shadow: 0 12px 30px rgba(0,82,153,0.12);
+      transition: transform .16s ease, box-shadow .16s ease;
+    }
+    .cta:hover{ transform: translateY(-4px); box-shadow: 0 20px 44px rgba(0,82,153,0.18); }
+    .cta:active{ transform: translateY(-1px); }
+
+    /* small note */
+    .subnote{ margin-top:14px; color: rgba(0,0,0,0.55); font-size:13px; }
+
+    /* responsive */
+    @media (max-width:520px){
+      .hero{ padding: 26px 18px; }
+      .greeting{ font-size:26px; }
+      .subtitle{ font-size:15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero" role="main" aria-labelledby="greet">
+    <h1 id="greet" class="greeting anim delay-1">BONJOUR TOUT LE MONDE !</h1>
+
+    <div class="divider anim delay-2" aria-hidden="true"></div>
+
+    <div class="subtitle anim delay-3" style="--typing-delay:300ms">
+      Bienvenue en <strong>RMS2</strong> et <strong>RGL2</strong> de <strong>PIGIER</strong>.
+    </div>
+
+    <p class="lead anim delay-4">
+      Bienvenue sur mon tout premier site, très content de vous faire part de mon travail 🙂😇
+    </p>
+
+    <!-- CTA : adapte target selon ton frameset (target="affichage" ou "menu") -->
+    <a class="cta anim delay-4" href="menu.html#pulse" target="menu" title="Ouvrir le menu">Voir le menu</a>
+
+  </div>
+</body>
+</html>

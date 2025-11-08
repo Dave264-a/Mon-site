@@ -1,0 +1,91 @@
+/* ==== STYLE GLOBAL POUR TOUTES LES PAGES ==== */
+body {
+    background-color: #cfe2f3; /* bleu ciel doux */
+    font-family: Arial, sans-serif;
+    color: #003366; /* bleu foncé pour le texte */
+    margin: 0;
+    padding: 0;
+}
+
+/* Titres */
+h1, h2, h3, h4 {
+    color: #001f3f;
+    text-align: center;
+}
+
+/* Liens */
+a {
+    color: #003366;
+    text-decoration: none;
+}
+a:hover {
+    color: #001f3f;
+    text-decoration: underline;
+}
+
+/* Tableaux */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+    background-color: #e9f3fc;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+caption {
+    background-color: #003366;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
+td, th {
+    border: 1px solid #b6d7f0;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Boutons et liens de menu */
+button, .menu-link {
+    background-color: #e9f3fc;
+    color: #003366;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.25s, transform 0.18s;
+}
+button:hover, .menu-link:hover {
+    background-color: #b6d7f0;
+    transform: translateY(-3px);
+}
+
+/* Formulaires */
+input, textarea, select {
+    border: 1px solid #b6d7f0;
+    border-radius: 5px;
+    padding: 8px;
+    width: 90%;
+    margin: 8px auto;
+    display: block;
+}
+input[type="submit"], input[type="button"] {
+    width: auto;
+    background-color: #003366;
+    color: white;
+}
+input[type="submit"]:hover {
+    background-color: #001f3f;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

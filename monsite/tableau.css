@@ -1,0 +1,80 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(120deg, #0099ff, #00bfa6);
+    color: #333;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+/* Styles communs à tous les tableaux */
+table {
+    border-collapse: collapse;
+    margin: 0 auto 30px auto;
+    width: 90%;
+    max-width: 800px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+caption {
+    background: #0078d7;
+    color: white;
+    font-size: 20px;
+    padding: 12px;
+    font-weight: bold;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #e6f3ff;
+    color: #0078d7;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #e6f3ff;
+    transition: 0.3s;
+}
+
+/* Spécifiques à chaque tableau */
+.table1 th {
+    background-color: #dceeff;
+}
+
+.table2 th {
+    background-color: #ffe9c6;
+    color: #d57a00;
+}
+
+.table3 th {
+    background-color: #e7f0ff;
+    color: #005fa3;
+}
+
+@media (max-width: 600px) {
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    caption {
+        font-size: 16px;
+    }
+}
